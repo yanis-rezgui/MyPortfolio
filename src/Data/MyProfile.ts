@@ -22,7 +22,7 @@ export const profile: Profile = {
 
   location: "Algiers, Algeria",
 
-  avatar: "https://res.cloudinary.com/dub4fhabm/image/upload/v1793392573/MaPhoto2_hh5yhd.png",
+  avatar: "",
 
   // Add the URL to your CV when it is ready.
   // Example: "/documents/yanis-rezgui-cv.pdf"
