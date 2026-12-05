@@ -1172,13 +1172,14 @@ export const Projects: Project[] = [
       en: "Storage of analyses and reports in MongoDB.",
     },
   ],
-  coverImage: "https://media.licdn.com/dms/image/v2/D5622AQG7pliRsJSfKw/feedshare-shrink_1280/B56Z7agWyDHIAQ-/0/1781782375869?e=1795651200&v=beta&t=4Qopx0iT6sZY7MbJMSSc9DgDqg7ZtDbh5n6IcFXn7Gc",
+  coverImage: "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484792/1781782377001_xufvqb.jpg",
   gallery: [
-    "https://media.licdn.com/dms/image/v2/D5622AQG7pliRsJSfKw/feedshare-shrink_1280/B56Z7agWyDHIAQ-/0/1781782375869?e=1795651200&v=beta&t=4Qopx0iT6sZY7MbJMSSc9DgDqg7ZtDbh5n6IcFXn7Gc",
-    "https://media.licdn.com/dms/image/v2/D5622AQH85huN4bp7xw/feedshare-shrink_1280/B56Z7agW.gGcAM-/0/1781782376656?e=1795651200&v=beta&t=aCXX9N8wRwTc_DkA0SvQ1CueUXfkUefPNL5LfOGruuQ",
-    "https://media.licdn.com/dms/image/v2/D5622AQHHp1SF7aBmKA/feedshare-shrink_1280/B56Z7agW7GHcAM-/0/1781782376374?e=1795651200&v=beta&t=nCyzWBwKF4xmOQoYmlMsBXTMIFkeB7laWi6eXHfmbxo",
-    "https://media.licdn.com/dms/image/v2/D5622AQFx8CoT6uxXxg/feedshare-shrink_1280/B56Z7agXCUHcAQ-/0/1781782377001?e=1795651200&v=beta&t=uomQhS5K8gMYoll6grBKNEsfWOakEwDJB-jRJliickE",
-    "https://media.licdn.com/dms/image/v2/D5622AQHi2dSu4b8wAg/feedshare-shrink_1280/B56Z7agW_gGoAQ-/0/1781782376714?e=1795651200&v=beta&t=t4m4ap69S39gMCXwB_FMV4UItNxDAZbtOBJ3DM9L-Ck"
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484792/1781782377001_xufvqb.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484797/1781782376714_dxohjf.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484801/1781782376328_fgpdtc.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484808/1781782375869_iiisg0.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484814/1781782376656_mgu6jf.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484818/1781782376374_hinmwg.jpg",
   ],
   liveUrl: "https://supply-pilot-one.vercel.app",
   githubUrl: "https://github.com/yanis-rezgui/SupplyPilot",
@@ -1574,13 +1575,19 @@ export const Projects: Project[] = [
         en: "Product approach built around team needs.",
       },
     ],
-    coverImage: "/images/projects/nexora/cover.webp",
+    coverImage: "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484312/1788199540934_imfycj.jpg",
     gallery: [
-      "/images/projects/nexora/home.webp",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484312/1788199540934_imfycj.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484317/1788199540966_kmmgml.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484321/1788199540814_ko6m4d.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484332/1788199540963_d9my1q.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484342/1788199540959_hixudv.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484352/1788199540956_vmu0ro.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484359/1788199540874_utbn5v.jpg"
     ],
     category: ProjectCategories.saas,
-    featured: false,
-    published: false,
+    featured: true,
+    published: true,
     order: 7,
   },
 
@@ -1618,13 +1625,327 @@ export const Projects: Project[] = [
         en: "SaaS-oriented approach intended to support developer workflows.",
       },
     ],
-    coverImage: "/images/projects/schemaforge/cover.webp",
+    coverImage: "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484490/1784721352453_istufv.jpg",
     gallery: [
-      "/images/projects/schemaforge/home.webp",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484490/1784721352453_istufv.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484495/1784721352423_gjwnzg.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484500/1784721352320_ncvv79.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484506/1784721352676_rxsme2.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484510/1784721352779_yemmch.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484515/1784721355944_sxqtps.jpg",
+      "https://res.cloudinary.com/dub4fhabm/image/upload/v1796484519/1784721353033_hmkv8r.jpg"
     ],
     category: ProjectCategories.saas,
-    featured: false,
-    published: false,
+    featured: true,
+    published: true,
     order: 8,
   },
+
+
+{
+  id: "nova-fashion",
+  title: {
+    fr: "Nova Fashion",
+    en: "Nova Fashion",
+  },
+  slug: {
+    fr: "nova-fashion",
+    en: "nova-fashion",
+  },
+
+  shortDescription: {
+    fr: "Une boutique e-commerce Full-Stack dédiée à la mode, avec gestion des commandes, variantes de produits et tableau de bord administrateur.",
+    en: "A full-stack fashion e-commerce store featuring order management, product variants, and an administration dashboard.",
+  },
+
+  description: {
+    fr: "Nova Fashion est une plateforme e-commerce Full-Stack dédiée à la vente de vêtements. Elle propose une boutique en ligne permettant aux clients de parcourir le catalogue, consulter les détails des articles, sélectionner leurs tailles et couleurs, gérer leurs favoris et effectuer des commandes. La plateforme intègre également un tableau de bord administrateur complet permettant de gérer les vêtements, les catégories, les stocks, les commandes, les utilisateurs et les paramètres de la boutique. Un système de notifications en temps réel facilite le suivi des opérations commerciales.",
+    en: "Nova Fashion is a full-stack e-commerce platform dedicated to clothing retail. It provides an online storefront where customers can browse the catalog, explore product details, select sizes and colors, manage their wishlist, and place orders. The platform also features a comprehensive administration dashboard for managing clothing items, categories, inventory, orders, users, and store settings. A real-time notification system helps administrators monitor business operations.",
+  },
+
+  technologies: [
+    "React 19",
+    "TypeScript",
+    "JavaScript",
+    "Vite 8",
+    "Tailwind CSS 4",
+    "React Router DOM",
+    "Context API",
+    "Framer Motion",
+    "Recharts",
+    "Node.js",
+    "Express 5",
+    "MongoDB",
+    "Mongoose 9",
+    "JWT",
+    "bcrypt",
+    "Cloudinary",
+    "Multer",
+    "Socket.IO",
+    "Helmet",
+  ],
+
+  features: [
+    {
+      fr: "Catalogue de vêtements avec navigation par catégories et consultation des produits.",
+      en: "Clothing catalog with category-based navigation and product browsing.",
+    },
+    {
+      fr: "Fiches produits détaillées avec variantes de tailles, couleurs et gestion des stocks.",
+      en: "Detailed product pages featuring size and color variants with inventory tracking.",
+    },
+    {
+      fr: "Panier interactif et parcours de commande pour les clients.",
+      en: "Interactive shopping cart and customer checkout flow.",
+    },
+    {
+      fr: "Système de favoris permettant aux clients de sauvegarder leurs articles préférés.",
+      en: "Wishlist system allowing customers to save their favorite items.",
+    },
+    {
+      fr: "Tableau de bord administratif avec indicateurs clés, statistiques et graphiques commerciaux.",
+      en: "Admin dashboard featuring key performance indicators, statistics, and business charts.",
+    },
+    {
+      fr: "Gestion complète des vêtements, catégories, images, variantes et niveaux de stock.",
+      en: "Complete management of clothing items, categories, images, variants, and stock levels.",
+    },
+    {
+      fr: "Gestion des commandes avec recherche, filtres, pagination et suivi des statuts.",
+      en: "Order management with search, filters, pagination, and status tracking.",
+    },
+    {
+      fr: "Notifications administratives en temps réel grâce à Socket.IO.",
+      en: "Real-time administrative notifications powered by Socket.IO.",
+    },
+    {
+      fr: "Gestion des témoignages clients et du contenu de la page d'accueil.",
+      en: "Customer testimonial management and homepage content administration.",
+    },
+    {
+      fr: "Configuration des frais de livraison, coordonnées et réseaux sociaux de la boutique.",
+      en: "Management of shipping fees, contact information, and store social media links.",
+    },
+    {
+      fr: "Authentification sécurisée avec JWT et protection des routes administratives.",
+      en: "Secure JWT authentication and protected administration routes.",
+    },
+  ],
+
+  coverImage: "https://res.cloudinary.com/dub4fhabm/image/upload/v1796483530/1790550585724_nhdmyy.jpg",
+
+  gallery: [
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796483530/1790550585724_nhdmyy.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796483534/1790550586141_bxrx3u.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796483538/1790550585591_bqe10b.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796483542/1790550585554_lhtymk.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796483545/1790550585858_qpgw1e.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796483549/1790550585679_vm1gwp.jpg",
+    "https://res.cloudinary.com/dub4fhabm/image/upload/v1796483761/Capture_d_%C3%A9cran_du_2026-12-05_16-15-15_wcifi4.png",
+  ],
+
+  liveUrl: "https://nova-fashion-rho.vercel.app/",
+  githubUrl: "https://github.com/yanis-rezgui/Nova-Fashion",
+
+  category: ProjectCategories.websites,
+
+  details: {
+    info: {
+      client: "Concept Project",
+      industry: {
+        fr: "Mode et commerce électronique",
+        en: "Fashion and E-commerce",
+      },
+      projectType: {
+        fr: "Boutique e-commerce de vêtements",
+        en: "Fashion E-commerce Store",
+      },
+      role: {
+        fr: "Développeur Full-Stack",
+        en: "Full-Stack Developer",
+      },
+      status: "online",
+    },
+
+    service: {
+      name: {
+        fr: "Développement de boutiques e-commerce",
+        en: "E-commerce Development",
+      },
+      slug: "ecommerce-development",
+    },
+
+    introduction: {
+      fr: "Nova Fashion est une boutique e-commerce conçue pour proposer une expérience d'achat moderne et intuitive dans le domaine de la mode. La plateforme associe une interface publique permettant aux clients de découvrir les collections et de passer commande à un espace d'administration dédié à la gestion complète de l'activité commerciale.",
+      en: "Nova Fashion is an e-commerce store designed to provide a modern and intuitive shopping experience in the fashion industry. The platform combines a public storefront where customers can explore collections and place orders with an administration area dedicated to managing business operations.",
+    },
+
+    problem: {
+      fr: "La gestion d'une boutique de vêtements en ligne nécessite de coordonner plusieurs opérations : présentation des articles, gestion des variantes de tailles et de couleurs, suivi des stocks, traitement des commandes et administration du contenu. Une solution centralisée est nécessaire pour simplifier ces opérations tout en proposant une expérience d'achat fluide aux clients.",
+      en: "Managing an online clothing store requires coordinating several operations, including product presentation, size and color variant management, inventory tracking, order processing, and content administration. A centralized solution is needed to simplify these operations while providing customers with a smooth shopping experience.",
+    },
+
+    solution: {
+      fr: "Développement d'une plateforme e-commerce Full-Stack composée d'une boutique publique et d'un tableau de bord administrateur. Les clients peuvent parcourir les vêtements, sélectionner leurs variantes, gérer leurs favoris et passer commande. Les administrateurs disposent d'un espace complet pour gérer les produits, les catégories, les stocks, les commandes, les témoignages et les paramètres de la boutique. L'intégration de Socket.IO permet également de recevoir des notifications administratives en temps réel.",
+      en: "Developed a full-stack e-commerce platform featuring a public storefront and an administration dashboard. Customers can browse clothing items, select product variants, manage their wishlist, and place orders. Administrators have access to a comprehensive management area for products, categories, inventory, orders, testimonials, and store settings. Socket.IO integration also enables real-time administrative notifications.",
+    },
+
+    results: [
+      {
+        fr: "Développement d'une boutique en ligne complète dédiée à la vente de vêtements.",
+        en: "Developed a complete online storefront dedicated to clothing retail.",
+      },
+      {
+        fr: "Mise en place d'une gestion des variantes de produits et des stocks par taille et couleur.",
+        en: "Implemented product variant and inventory management by size and color.",
+      },
+      {
+        fr: "Centralisation de la gestion commerciale dans un tableau de bord administratif.",
+        en: "Centralized business operations through an administration dashboard.",
+      },
+      {
+        fr: "Intégration d'un système de notifications en temps réel pour le suivi des commandes et des opérations administratives.",
+        en: "Integrated a real-time notification system for order tracking and administrative operations.",
+      },
+    ],
+
+    contributions: [
+      {
+        fr: "Conception et développement de l'interface e-commerce avec React et Tailwind CSS.",
+        en: "Designed and developed the e-commerce interface using React and Tailwind CSS.",
+      },
+      {
+        fr: "Développement d'une API REST avec Node.js et Express 5.",
+        en: "Developed a REST API using Node.js and Express 5.",
+      },
+      {
+        fr: "Conception des modèles de données et intégration de MongoDB avec Mongoose.",
+        en: "Designed data models and integrated MongoDB using Mongoose.",
+      },
+      {
+        fr: "Implémentation d'un système d'authentification JWT avec gestion des accès administrateurs.",
+        en: "Implemented JWT authentication with administrator access control.",
+      },
+      {
+        fr: "Développement des fonctionnalités CRUD pour la gestion des vêtements, catégories et variantes.",
+        en: "Developed CRUD functionality for managing clothing items, categories, and product variants.",
+      },
+      {
+        fr: "Mise en place d'un système de gestion des commandes avec filtres, recherche et suivi des statuts.",
+        en: "Implemented an order management system with filtering, search, and status tracking.",
+      },
+      {
+        fr: "Intégration de Cloudinary et Multer pour le stockage et la gestion des images produits.",
+        en: "Integrated Cloudinary and Multer for product image storage and management.",
+      },
+      {
+        fr: "Implémentation de notifications en temps réel avec Socket.IO et authentification des connexions.",
+        en: "Implemented real-time notifications using Socket.IO with authenticated connections.",
+      },
+      {
+        fr: "Développement d'un tableau de bord analytique avec Recharts pour visualiser les indicateurs commerciaux.",
+        en: "Developed an analytics dashboard using Recharts to visualize business metrics.",
+      },
+      {
+        fr: "Renforcement de la sécurité avec Helmet, CORS et express-rate-limit.",
+        en: "Strengthened application security using Helmet, CORS, and express-rate-limit.",
+      },
+    ],
+
+    technicalDescription: {
+      fr: "Nova Fashion repose sur une architecture Full-Stack séparant le frontend React du backend Node.js et Express 5. Le backend expose une API REST organisée autour des principales ressources métier : authentification, vêtements, variantes, catégories, commandes, utilisateurs et paramètres de la boutique. MongoDB avec Mongoose assure la persistance des données. L'authentification repose sur JWT et le hachage des mots de passe avec bcrypt. Multer et Cloudinary assurent le traitement et le stockage des images. Socket.IO est intégré au serveur HTTP pour diffuser des événements en temps réel aux administrateurs authentifiés. Le frontend utilise React Context API pour organiser la gestion des différents domaines fonctionnels.",
+      en: "Nova Fashion follows a full-stack architecture separating the React frontend from the Node.js and Express 5 backend. The backend exposes a REST API organized around the main business resources: authentication, clothing items, variants, categories, orders, users, and store settings. MongoDB with Mongoose handles data persistence. Authentication relies on JWT and bcrypt password hashing. Multer and Cloudinary handle image processing and storage. Socket.IO is integrated into the HTTP server to broadcast real-time events to authenticated administrators. The frontend uses React Context API to organize state management across different application domains.",
+    },
+
+    techStack: [
+      {
+        category: {
+          fr: "Frontend",
+          en: "Frontend",
+        },
+        technologies: [
+          "React 19",
+          "TypeScript",
+          "JavaScript",
+          "Vite 8",
+          "Tailwind CSS 4",
+          "React Router DOM v7",
+          "Context API",
+          "Framer Motion",
+          "Lucide React",
+        ],
+      },
+      {
+        category: {
+          fr: "Backend",
+          en: "Backend",
+        },
+        technologies: [
+          "Node.js",
+          "Express 5",
+          "REST API",
+        ],
+      },
+      {
+        category: {
+          fr: "Base de données",
+          en: "Database",
+        },
+        technologies: [
+          "MongoDB",
+          "Mongoose 9",
+        ],
+      },
+      {
+        category: {
+          fr: "Authentification et sécurité",
+          en: "Authentication and Security",
+        },
+        technologies: [
+          "JWT",
+          "bcrypt",
+          "Helmet",
+          "CORS",
+          "express-rate-limit",
+        ],
+      },
+      {
+        category: {
+          fr: "Stockage et gestion des médias",
+          en: "Storage and Media Management",
+        },
+        technologies: [
+          "Cloudinary",
+          "Multer",
+        ],
+      },
+      {
+        category: {
+          fr: "Temps réel et visualisation",
+          en: "Real-time and Data Visualization",
+        },
+        technologies: [
+          "Socket.IO",
+          "Recharts",
+        ],
+      },
+      {
+        category: {
+          fr: "Outils et déploiement",
+          en: "Tools and Deployment",
+        },
+        technologies: [
+          "Vercel",
+          "Git",
+          "GitHub",
+        ],
+      },
+    ],
+  },
+
+  featured: false,
+  published: true,
+  order: 6,
+},
+
 ];
