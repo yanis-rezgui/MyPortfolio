@@ -22,7 +22,7 @@ export const profile: Profile = {
 
   location: "Algiers, Algeria",
 
-  avatar: "/mon_image.JPG",
+  avatar: "",
 
   // Add the URL to your CV when it is ready.
   // Example: "/documents/yanis-rezgui-cv.pdf"
